@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (download separately — see datasets/README.md)
+datasets/*.csv
+datasets/*.txt
+datasets/*.xlsx
+datasets/*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# pytest
+.pytest_cache/
